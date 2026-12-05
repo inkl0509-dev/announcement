@@ -1206,7 +1206,7 @@ function updatePreview(){
 function fillSelects(){
  fillDestinations();
  if(!$("bDest").value)$("bDest").value="Colombo";
- const gates=[];for(let i=1;i<=12;i++)gates.push(`A${String(i).padStart(2,"0")}`);for(let i=1;i<=4;i++)gates.push(`B${String(i).padStart(2,"0")}`);
+ const gates=[];for(let i=1;i<=12;i++)gates.push(`A${String(i).padStart(2,"0")}`);for(let i=1;i<=5;i++)gates.push(`B${String(i).padStart(2,"0")}`);
  ["bGate","gOld","gNew"].forEach(id=>$(id).innerHTML=gates.map(g=>`<option>${g}</option>`).join(""));
  $("bGate").value="A01";$("gOld").value="A03";$("gNew").value="A08";
 }
